@@ -1,0 +1,225 @@
+# Pandora Shaders - textos del menú en español
+
+# ---------------- Perfiles de calidad ----------------
+profile=Perfil de calidad
+profile.comment=Ajusta de una vez la calidad de los efectos más pesados. Todos los perfiles conservan los mismos efectos; solo cambian la resolución y las muestras de sombras, oclusión, reflejos, objetos celestes y bloom. Patata: para gráficos integrados. Intermedio: equipos modestos. Alto: recomendado. Extremo: tarjetas potentes.
+profile.POTATO=Patata
+profile.MEDIUM=Intermedio
+profile.HIGH=Alto
+profile.EXTREME=Extremo
+
+# ---------------- Estilo ----------------
+option.STYLE_MODE=Estilo
+option.STYLE_MODE.comment=Explorador de mundos: la experiencia completa de Pandora (cielo alienígena, planetas, ovnis, esporas, vegetación luminosa). Terrícola: un mundo como la Tierra, con cielo azul, el sol, la luna y las nubes de Minecraft; conserva auroras, rastro luminoso en el agua, plancton, flores y arbustos luminosos, mobs y minerales brillantes, saturación y reflejos, con un bloom más discreto.
+value.STYLE_MODE.0=Explorador de mundos
+value.STYLE_MODE.1=Terrícola
+
+# ---------------- Pantallas ----------------
+screen.GLOW=Bioluminiscencia
+screen.GLOW.comment=Brillo propio de plantas, hojas, pasto, minerales y criaturas.
+screen.TRAIL=Rastro del jugador
+screen.TRAIL.comment=El agua y el pasto se iluminan por donde pasa tu personaje.
+screen.WATER=Agua
+screen.WATER.comment=Olas, transparencia, plancton luminoso y ondas al moverte.
+screen.SKY=Cielo y planetas
+screen.SKY.comment=Estrellas, galaxia, gigante gaseoso, lunas, auroras y nubes.
+screen.OBJECTS=Objetos celestes (1561)
+screen.OBJECTS.comment=Objetos metálicos simétricos que flotan en el cielo, inspirados en el fenómeno celeste de Núremberg de 1561.
+screen.ATMOS=Atmósfera
+screen.ATMOS.comment=Niebla, esporas flotantes y movimiento de las plantas con el viento.
+screen.LIGHTING=Iluminación y sombras
+screen.LIGHTING.comment=Sombras del sol y la luna, oclusión ambiental, luz en la mano y color de la luz.
+screen.REFLECT=Reflejos
+screen.REFLECT.comment=Reflejos en agua, vidrio, metales, bloques pulidos y superficies mojadas por la lluvia.
+screen.POST=Color y cámara
+screen.POST.comment=Exposición, saturación, bloom y viñeta de la imagen final.
+
+# ---------------- Bioluminiscencia ----------------
+option.PLANT_GLOW=Brillo de plantas
+option.PLANT_GLOW.comment=Intensidad del brillo nocturno de hierba, helechos, flores, arbustos, hongos y plantas acuáticas. 0 lo apaga.
+option.LEAF_GLOW=Brillo de hojas
+option.LEAF_GLOW.comment=Intensidad del brillo nocturno de las hojas de los árboles y las enredaderas.
+option.GRASS_GLOW=Puntitos del pasto
+option.GRASS_GLOW.comment=Intensidad de los puntitos blancos que brillan sobre los bloques de pasto de noche.
+option.ORE_GLOW=Brillo de minerales
+option.ORE_GLOW.comment=Los minerales brillan con su propio color en la oscuridad (diamante cian, redstone roja...). También afecta a la amatista.
+option.HOSTILE_GLOW=Brillo de mobs hostiles
+option.HOSTILE_GLOW.comment=Zombis, esqueletos, creepers, arañas, brujas, endermans, etc. brillan de noche y en la oscuridad con el color de su propia textura.
+option.AXOLOTL_GLOW=Brillo de ajolotes
+option.AXOLOTL_GLOW.comment=Los ajolotes brillan con el color de su variante (rosa, dorado, cian, azul...).
+option.GLOW_IN_CAVES=Brillo en zonas oscuras
+option.GLOW_IN_CAVES.comment=Cuánto brillan plantas y mobs durante el día cuando están en cuevas o bajo techo. 0: solo brillan de noche.
+option.GLOW_PULSE=Pulso de la luz
+option.GLOW_PULSE.comment=La bioluminiscencia sube y baja lentamente, como si respirara.
+option.FOLIAGE_TEAL=Follaje turquesa
+option.FOLIAGE_TEAL.comment=Desplaza el verde de hojas y pasto hacia el turquesa típico de Pandora. 0 deja los colores originales. No se aplica en el estilo Terrícola.
+
+# ---------------- Rastro ----------------
+option.TRAIL_GLOW=Intensidad del rastro
+option.TRAIL_GLOW.comment=Qué tanto se iluminan el agua y el pasto por donde caminas o nadas. 0 lo apaga. En el estilo Terrícola solo se ilumina el agua.
+option.TRAIL_DURATION=Duración del rastro
+option.TRAIL_DURATION.comment=Segundos que tarda el rastro en apagarse.
+option.TRAIL_RADIUS=Ancho del rastro
+option.TRAIL_RADIUS.comment=Radio en bloques de la zona que se ilumina alrededor del personaje.
+
+# ---------------- Agua ----------------
+option.WATER_WAVES=Olas
+option.WATER_WAVES.comment=Altura del oleaje de la superficie del agua. 0: agua lisa.
+option.WATER_RIPPLES=Ondas del jugador
+option.WATER_RIPPLES.comment=Ondas circulares con espuma alrededor del personaje al entrar y moverse en el agua. Un chapuzón desde altura las hace más fuertes.
+option.WATER_PLANKTON=Plancton luminoso
+option.WATER_PLANKTON.comment=Pequeños píxeles azules que brillan y derivan por el agua de noche.
+option.WATER_ALPHA=Opacidad del agua
+option.WATER_ALPHA.comment=Valores bajos dejan ver más el fondo; valores altos hacen el agua más profunda y oscura.
+
+# ---------------- Cielo ----------------
+option.STAR_DENSITY=Cantidad de estrellas
+option.STAR_DENSITY.comment=Cuántas estrellas se ven de noche.
+option.STAR_BRIGHTNESS=Brillo de estrellas
+option.STAR_BRIGHTNESS.comment=Qué tan intensas se ven las estrellas.
+option.NEBULA_STRENGTH=Galaxia y nebulosas
+option.NEBULA_STRENGTH.comment=Intensidad de la banda galáctica y las nubes de colores del cielo nocturno.
+option.SKY_SATURATION=Saturación del cielo
+option.SKY_SATURATION.comment=Intensidad de los colores del cielo, la niebla y los reflejos del cielo.
+option.PIXEL_PLANETS=Planetas pixelados
+option.PIXEL_PLANETS.comment=Dibuja planetas, lunas y anillos con píxeles grandes, al estilo de Minecraft.
+option.PLANET_PIXELS=Resolución de planetas
+option.PLANET_PIXELS.comment=Tamaño de los píxeles de los planetas. Valores bajos: píxeles más grandes.
+option.GAS_GIANT=Gigante gaseoso
+option.GAS_GIANT.comment=Planeta azul con anillos fijo en el cielo del norte, visible de día y de noche.
+option.GAS_GIANT_SIZE=Tamaño del gigante gaseoso
+option.GAS_GIANT_SIZE.comment=Qué tan grande se ve el gigante gaseoso en el cielo.
+option.MOONS=Lunas
+option.MOONS.comment=Dos lunas que cruzan el cielo: una rocosa con cráteres y otra helada.
+option.AURORA=Auroras
+option.AURORA.comment=Cortinas de luz verde y violeta en el cielo nocturno.
+option.CIRRUS=Nubes iridiscentes
+option.CIRRUS.comment=Nubes altas y finas con reflejos de colores.
+option.SUN_HALO=Halo solar
+option.SUN_HALO.comment=Anillo de colores alrededor del sol durante el día.
+option.VANILLA_CLOUDS=Nubes de Minecraft
+option.VANILLA_CLOUDS.comment=Muestra las nubes normales de Minecraft. El estilo Terrícola las muestra siempre.
+
+# ---------------- Objetos celestes ----------------
+option.SKY_OBJECTS=Objetos celestes
+option.SKY_OBJECTS.comment=Esferas, cruces, tubos y discos metálicos que flotan muy alto en el cielo, inspirados en el fenómeno de Núremberg de 1561. Puedes caminar bajo ellos.
+option.SKY_OBJECT_FREQUENCY=Frecuencia de aparición
+option.SKY_OBJECT_FREQUENCY.comment=Parte del tiempo que cada objeto está visible (en ciclos de 6 minutos). 1.0: siempre visibles.
+option.SKY_OBJECT_DENSITY=Cantidad
+option.SKY_OBJECT_DENSITY.comment=Cuántos objetos hay repartidos por el cielo.
+option.SKY_OBJECT_SIZE=Tamaño
+option.SKY_OBJECT_SIZE.comment=Tamaño de los objetos.
+option.SKY_OBJECT_HEIGHT=Altura
+option.SKY_OBJECT_HEIGHT.comment=A cuántos bloques de altura flotan.
+option.SKY_OBJECT_GLOW=Brillo de las luces
+option.SKY_OBJECT_GLOW.comment=Intensidad de las vetas y luces de los objetos, más visibles de noche.
+option.VOXEL_OBJECTS=Hechos de bloques
+option.VOXEL_OBJECTS.comment=Los objetos se construyen con pequeños bloques metálicos, al estilo de Minecraft. Desactivado: formas lisas.
+option.SKY_OBJECT_VOXELS=Cantidad de bloques
+option.SKY_OBJECT_VOXELS.comment=Bloques por lado de cada objeto. Valores altos: más detalle y más costo.
+option.SKY_OBJECT_STEPS=Calidad de formas lisas
+option.SKY_OBJECT_STEPS.comment=Precisión de los objetos cuando no están hechos de bloques.
+
+# ---------------- Atmósfera ----------------
+option.SPORES=Esporas flotantes
+option.SPORES.comment=Partículas luminosas que flotan en el aire de noche (y plancton bajo el agua).
+option.SPORE_AMOUNT=Cantidad de esporas
+option.SPORE_AMOUNT.comment=Cuántas esporas flotan a tu alrededor.
+option.FOG_DENSITY=Densidad de niebla
+option.FOG_DENSITY.comment=Niebla de la distancia y bruma baja nocturna. 0 la desactiva.
+option.WAVING_PLANTS=Plantas con viento
+option.WAVING_PLANTS.comment=Hierba, flores, hojas y cultivos se mecen con el viento.
+option.WAVING_STRENGTH=Fuerza del viento
+option.WAVING_STRENGTH.comment=Qué tanto se mueven las plantas.
+
+# ---------------- Iluminación y sombras ----------------
+option.SHADOWS=Sombras
+option.SHADOWS.comment=Sombras proyectadas por el sol y la luna. Es el efecto que más rendimiento consume.
+option.shadowMapResolution=Resolución de sombras
+option.shadowMapResolution.comment=Nitidez de las sombras. Valores altos: sombras más definidas y más costo.
+option.shadowDistance=Distancia de sombras
+option.shadowDistance.comment=Hasta cuántos bloques de distancia se dibujan sombras.
+option.SHADOW_SOFTNESS=Suavidad de sombras
+option.SHADOW_SOFTNESS.comment=Qué tan difusos son los bordes de las sombras.
+option.SHADOW_SAMPLES=Calidad de sombras
+option.SHADOW_SAMPLES.comment=Muestras por píxel para suavizar las sombras. Valores bajos: más rápido pero con más grano.
+option.COLORED_SHADOWS=Sombras de color
+option.COLORED_SHADOWS.comment=La luz que atraviesa vidrio tintado proyecta su color en el suelo.
+option.SHADOW_PENUMBRA=Penumbra
+option.SHADOW_PENUMBRA.comment=Las sombras son nítidas cerca del objeto y más suaves cuanto más lejos está, como en la vida real.
+option.AMBIENT_OCCLUSION=Oclusión ambiental
+option.AMBIENT_OCCLUSION.comment=Sombras suaves en rincones, bajo las hojas y donde se juntan los bloques.
+option.AO_STRENGTH=Intensidad de oclusión
+option.AO_STRENGTH.comment=Qué tan oscuras son las sombras de los rincones.
+option.AO_RADIUS=Radio de oclusión
+option.AO_RADIUS.comment=Tamaño de la zona oscurecida alrededor de rincones y uniones.
+option.AO_SAMPLES=Calidad de oclusión
+option.AO_SAMPLES.comment=Muestras por píxel de la oclusión. Valores bajos: más rápido.
+option.HANDLIGHT=Luz en la mano
+option.HANDLIGHT.comment=Sostener una antorcha, farol, bayas luminosas, etc. ilumina a tu alrededor con su color.
+option.HANDLIGHT_STRENGTH=Intensidad de la luz en la mano
+option.HANDLIGHT_STRENGTH.comment=Qué tan fuerte ilumina el objeto que sostienes.
+option.sunPathRotation=Inclinación del sol
+option.sunPathRotation.comment=Ángulo del recorrido del sol y la luna en el cielo. Cambia la dirección de las sombras.
+option.SUN_INTENSITY=Intensidad del sol
+option.SUN_INTENSITY.comment=Fuerza de la luz directa del sol y la luna.
+option.AMBIENT_INTENSITY=Luz ambiental
+option.AMBIENT_INTENSITY.comment=Luz que llega del cielo a las zonas en sombra.
+option.NIGHT_BRIGHTNESS=Brillo nocturno
+option.NIGHT_BRIGHTNESS.comment=Qué tan clara se ve la noche.
+option.BLOCKLIGHT_R=Luz de bloques: rojo
+option.BLOCKLIGHT_R.comment=Componente roja del color de la luz de antorchas y otros bloques.
+option.BLOCKLIGHT_G=Luz de bloques: verde
+option.BLOCKLIGHT_G.comment=Componente verde del color de la luz de antorchas y otros bloques.
+option.BLOCKLIGHT_B=Luz de bloques: azul
+option.BLOCKLIGHT_B.comment=Componente azul del color de la luz de antorchas y otros bloques.
+
+# ---------------- Reflejos ----------------
+option.REFLECTIONS=Reflejos en pantalla
+option.REFLECTIONS.comment=Las superficies reflejan lo que se ve en la pantalla; si no hay nada que reflejar, reflejan el cielo.
+option.REFL_STRENGTH=Intensidad de reflejos
+option.REFL_STRENGTH.comment=Qué tan visibles son los reflejos.
+option.REFL_QUALITY=Calidad de reflejos
+option.REFL_QUALITY.comment=Precisión con la que se buscan los reflejos. Valores bajos: más rápido.
+option.GLASS_REFL=Vidrio y hielo
+option.GLASS_REFL.comment=El vidrio, el vidrio tintado y el hielo reflejan su entorno.
+option.GLASS_ROUGH=Vidrio rugoso
+option.GLASS_ROUGH.comment=El vidrio tiene relieve y deforma lo que se ve a través y lo que refleja.
+option.GLASS_ROUGH_STRENGTH=Relieve del vidrio
+option.GLASS_ROUGH_STRENGTH.comment=Qué tan marcado es el relieve del vidrio rugoso.
+option.METAL_REFL=Metales
+option.METAL_REFL.comment=Hierro, cobre, oro, netherita, barrotes, calderos y yunques reflejan con el color del metal.
+option.POLISHED_REFL=Bloques pulidos
+option.POLISHED_REFL.comment=Piedras pulidas, cuarzo, terracota esmaltada y obsidiana tienen un reflejo suave.
+option.RAIN_REFL=Superficies mojadas
+option.RAIN_REFL.comment=Con lluvia, el suelo y el pasto al aire libre se oscurecen, reflejan, forman charcos y muestran ondas de gotas.
+option.WET_STRENGTH=Intensidad de lo mojado
+option.WET_STRENGTH.comment=Qué tan mojadas y reflectantes se ven las superficies al llover.
+
+# ---------------- Color y cámara ----------------
+option.EXPOSURE=Exposición
+option.EXPOSURE.comment=Brillo general de la imagen.
+option.SATURATION=Saturación
+option.SATURATION.comment=Intensidad de todos los colores. 1.0: colores naturales.
+option.DAY_SATURATION=Saturación extra de día
+option.DAY_SATURATION.comment=Intensifica aún más los colores cuando es de día.
+option.VIBRANCE=Vibrance
+option.VIBRANCE.comment=Aviva los colores apagados sin exagerar los que ya son intensos.
+option.BLOOM_STRENGTH=Bloom
+option.BLOOM_STRENGTH.comment=Halo de luz alrededor de lo que brilla (bioluminiscencia, antorchas, sol).
+option.BLOOM_QUALITY=Calidad del bloom
+option.BLOOM_QUALITY.comment=Económica: más rápida, con un halo un poco menos suave.
+value.BLOOM_QUALITY.0=Económica
+value.BLOOM_QUALITY.1=Alta
+option.VIGNETTE=Viñeta
+option.VIGNETTE.comment=Oscurece suavemente los bordes de la pantalla.
+
+# ---------------- Diagnóstico ----------------
+option.DEBUG_VIEW=Vista de diagnóstico
+option.DEBUG_VIEW.comment=Solo para encontrar problemas; déjala desactivada para jugar.
+value.DEBUG_VIEW.0=Desactivada
+value.DEBUG_VIEW.1=Profundidad
+value.DEBUG_VIEW.2=Posición
+value.DEBUG_VIEW.3=Materiales
+value.DEBUG_VIEW.4=Mapa del rastro
+value.DEBUG_VIEW.5=Cielo (magenta)
